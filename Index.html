@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VC Nexus</title>
+
+  <link rel="stylesheet" href="Nexus.css">
+</head>
+
+<body>
+
+<header>
+  <h2>VC Nexus</h2>
+  <nav>
+    <a onclick="showSection('home')">Home</a>
+    <a onclick="showSection('programs')">Programs</a>
+    <a onclick="showSection('how')">How It Works</a>
+    <a onclick="showSection('contact')">Contact</a>
+    <button class="btn" onclick="showSection('apply')">Apply Now</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Break Into Venture Capital & Private Equity</h1>
+
+  <div class="tagline">
+    Connecting dreams to deals in Private Equity.
+  </div>
+
+  <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+    Learn More
+  </button>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About VC Nexus</h2>
+  <p>
+    VC Nexus bridges the gap between aspiration and execution by providing real, hands-on experience through live deal projects, industry mentorship, and meaningful networking opportunities.
+  </p>
+</section>
+
+<!-- PROGRAMS -->
+<!-- PROGRAMS -->
+<section id="programs" class="section">
+  <h2 class="program-title">Our Programs</h2>
+
+  <div class="program-cards">
+
+    <div class="program-card">
+      <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c" alt="Live Projects">
+      <div class="program-content">
+        <h3>Live IB/PE Projects</h3>
+        <p>Work on real investment deals and gain hands-on exposure.</p>
+      </div>
+    </div>
+
+    <div class="program-card">
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="Financial Modeling">
+      <div class="program-content">
+        <h3>Financial Modeling</h3>
+        <p>Master valuation techniques and LBO modeling.</p>
+      </div>
+    </div>
+
+    <div class="program-card">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Internship">
+      <div class="program-content">
+        <h3>Internships</h3>
+        <p>Gain industry exposure with flexible remote opportunities.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW -->
+<!-- HOW IT WORKS -->
+<section id="how" class="section">
+  <h2 class="how-title">How It Works</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Apply</h3>
+        <p>Submit your application and express your interest.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="content">
+        <h3>Get Selected</h3>
+        <p>Our team reviews and shortlists candidates.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Work on Deals</h3>
+        <p>Gain real experience through live VC/PE projects.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="content">
+        <h3>Get Certified</h3>
+        <p>Earn certification to strengthen your profile.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="content">
+        <h3>Placement Support</h3>
+        <p>Access opportunities and career guidance.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p>Email: contact@vcnexus.com</p>
+</section>
+
+<!-- APPLY FORM -->
+<!-- APPLY FORM -->
+<!-- APPLY FORM -->
+<section id="apply" class="section">
+  <h2 class="form-title">Apply to VC Nexus</h2>
+
+  <form id="applyForm" class="form-card">
+
+    <div class="form-group">
+      <input id="name" name="name" type="text"  required>
+      <label for="name">Full Name</label>
+    </div>
+
+    <div class="form-group">
+      <input id="email" name="email" type="email" required>
+      <label for="email">Email Address</label>
+    </div>
+
+    <div class="form-group">
+      <input id="phone" name="phone" type="tel"  required>
+      <label for="phone">Phone Number</label>
+    </div>
+
+    <div class="form-group">
+      <select id="program" name="program" required>
+        <option value=""></option>
+        <option>Live VC/PE Projects</option>
+        <option>Financial Modeling</option>
+        <option>Virtual Internship</option>
+      </select>
+      <label for="program">Select Program</label>
+    </div>
+
+   
+
+    <button type="submit" class="btn submit-btn">Submit Application</button>
+
+  </form>
+
+</section>
+
+<footer>
+  <p>© 2026 VC Nexus | All Rights Reserved</p>
+</footer>
+
+ <script src="Nexus.js"></script>
+</body>
+</html>

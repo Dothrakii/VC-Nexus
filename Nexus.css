@@ -1,0 +1,310 @@
+    body { margin:0; font-family: Arial, sans-serif; color:#1a1a1a; }
+
+    header {
+      background:#0b1f3a;
+      color:white;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header nav a {
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      cursor:pointer;
+    }
+
+    .btn {
+      background:#d4af37;
+      color:black;
+      padding:10px 20px;
+      border:none;
+      cursor:pointer;
+    }
+
+    .hero {
+      height:100vh;
+      background:linear-gradient(rgba(11,31,58,0.8), rgba(11,31,58,0.8)),
+      url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a');
+      background-size:cover;
+      color:white;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1 {
+      font-size:42px;
+      margin-bottom:10px;
+      text-align:center;
+    }
+
+    .hero .tagline {
+      font-size:24px;
+      font-weight:bold;
+      margin:15px 0;
+      color:#d4af37;
+      text-align:center;
+    }
+
+    .hero button {
+      margin-top:20px;
+    }
+
+    .about {
+      padding:80px 40px;
+      text-align:center;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .about p {
+      font-size:18px;
+      line-height:1.7;
+      margin-top:15px;
+    }
+
+    .section {
+      padding:60px 40px;
+      display:none;
+    }
+
+    .active {
+      display:block;
+    }
+
+    .cards {
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+    }
+
+    .card {
+      flex:1;
+      min-width:250px;
+      padding:20px;
+      border:1px solid #eee;
+      border-radius:10px;
+    }
+
+    footer {
+      background:#0b1f3a;
+      color:white;
+      padding:30px;
+      text-align:center;
+    }
+  
+    <! -- Responsive Styles -->
+
+    /* ===== FORM DESIGN ===== */
+
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0b1f3a;
+}
+
+/* CARD */
+.form-card {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* GROUP */
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* INPUT STYLE */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 10px 5px;
+  font-size: 14px;
+  outline: none;
+  background: transparent;
+}
+
+/* LABEL */
+.form-group label {
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  color: #777;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* FLOAT EFFECT */
+.form-group input:focus ~ label,
+.form-group input:valid ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:valid ~ label,
+.form-group select:focus ~ label,
+.form-group select:valid ~ label {
+  top: -10px;
+  font-size: 12px;
+  color: #d4af37;
+}
+
+/* FOCUS LINE */
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-bottom: 2px solid #d4af37;
+}
+
+/* BUTTON */
+.submit-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* ===== PROGRAM SECTION UPGRADE ===== */
+
+.program-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #0b1f3a;
+}
+
+/* CONTAINER */
+.program-cards {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARD */
+.program-card {
+  width: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.program-card:hover {
+  transform: translateY(-8px);
+}
+
+/* IMAGE */
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.program-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.program-content h3 {
+  margin-bottom: 10px;
+  color: #0b1f3a;
+}
+
+.program-content p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===== TIMELINE STYLE ===== */
+
+.how-title {
+  text-align: center;
+  margin-bottom: 50px;
+  color: #0b1f3a;
+}
+
+/* TIMELINE LINE */
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 4px;
+  background: #d4af37;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* ITEM */
+.timeline-item {
+  padding: 20px 40px;
+  position: relative;
+  width: 50%;
+}
+
+/* LEFT */
+.timeline-item.left {
+  left: 0;
+}
+
+/* RIGHT */
+.timeline-item.right {
+  left: 50%;
+}
+
+/* CONTENT BOX */
+.timeline-item .content {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* DOT */
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background: #d4af37;
+  border-radius: 50%;
+  top: 25px;
+  right: -9px;
+  z-index: 1;
+}
+
+.timeline-item.right::after {
+  left: -9px;
+}
+
+/* TEXT */
+.timeline-item h3 {
+  margin-bottom: 8px;
+  color: #0b1f3a;
+}
+
+.timeline-item p {
+  font-size: 14px;
+  color: #555;
+}
+    
